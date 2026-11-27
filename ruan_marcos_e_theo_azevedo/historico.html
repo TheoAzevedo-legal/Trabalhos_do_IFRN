@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Mercado Esporte - Histórico de Compras</title>
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+
+		<nav class="navbar navbar-expand-lg navbar-dark nav-custom sticky-top">
+			<div class="container">
+				<span class="navbar-brand">
+					<img
+						src="Imagens/simbolo_raio.png"
+						alt="Símbolo de raio roxo"
+						width="24"
+						height="24"
+						class="icon-img me-1"
+					/>Mercado Esporte
+				</span>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#navbarNav"
+				>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbarNav">
+					<div class="mx-auto my-2 my-lg-0 w-50">
+						<input
+							class="form-control me-2"
+							type="search"
+							placeholder="Buscar produtos"
+							aria-label="Buscar"
+						/>
+					</div>
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item">
+							<a class="nav-link" href="login.html">
+								<img
+									src="Imagens/simbolo_usuario.png"
+									alt="Símbolo de usuário"
+									width="20"
+									height="20"
+									class="icon-img me-1"
+								/>Faça seu login
+							</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="carrinho.html">
+								<img
+									src="Imagens/simbolo_carrinho.png"
+									alt="Símbolo de carrinho"
+									width="20"
+									height="20"
+									class="icon-img me-1"
+								/>Carrinho
+							</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link active" href="historico.html">
+								<img
+									src="Imagens/simbolo_historico.png"
+									alt="Símbolo de histórico"
+									width="20"
+									height="20"
+									class="icon-img me-1"
+								/>Histórico
+							</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="acompanhamento.html">
+								<img
+									src="Imagens/simbolo_caminhao.png"
+									alt="Símbolo de acompanhamento"
+									width="20"
+									height="20"
+									class="icon-img me-1"
+								/>Acompanhe seu pedido
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+		<div class="container mt-5">
+			<div class="d-flex justify-content-between align-items-center mb-4">
+				<h3
+					class="text-uppercase fw-bold m-0"
+					style="color: var(--orange-main)"
+				>
+					<img
+						src="Imagens/simbolo_historico2.png"
+						alt="Símbolo de histórico"
+						width="28"
+						height="28"
+						class="icon-img me-2"
+					/>Histórico de Compras
+				</h3>
+				<a href="index.html" class="btn btn-outline-secondary">
+					← Voltar à página inicial
+				</a>
+			</div>
+
+			<div class="card mb-3 shadow-sm border">
+				<div
+					class="card-header bg-light d-flex justify-content-between"
+				>
+					<span
+						><strong>Pedido #1024</strong> - Realizado em
+						15/10/2026</span
+					>
+					<span class="badge bg-success">Entregue</span>
+				</div>
+				<div class="card-body">
+					<ul class="list-group list-group-flush">
+						<li
+							class="list-group-item d-flex align-items-center justify-content-between"
+						>
+							<div class="d-flex align-items-center">
+								<img
+									src="Imagens/camisa.jpg"
+									alt="Camisa"
+									style="
+										width: 50px;
+										height: 50px;
+										object-fit: contain;
+									"
+									class="me-3"
+								/>
+								<span>Camisa Esportiva Dry Fit</span>
+							</div>
+							<span>R$ 59,90</span>
+						</li>
+						<li
+							class="list-group-item d-flex align-items-center justify-content-between"
+						>
+							<div class="d-flex align-items-center">
+								<img
+									src="Imagens/tenis1.jpg"
+									alt="Tênis"
+									style="
+										width: 50px;
+										height: 50px;
+										object-fit: contain;
+									"
+									class="me-3"
+								/>
+								<span>Tênis de Corrida Performance</span>
+							</div>
+							<span>R$ 199,90</span>
+						</li>
+						<li
+							class="list-group-item d-flex align-items-center justify-content-between"
+						>
+							<div class="d-flex align-items-center">
+								<img
+									src="Imagens/creatina.jpg"
+									alt="Creatina"
+									style="
+										width: 50px;
+										height: 50px;
+										object-fit: contain;
+									"
+									class="me-3"
+								/>
+								<span>Pote de Creatina (300g)</span>
+							</div>
+							<span>R$ 89,90</span>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>

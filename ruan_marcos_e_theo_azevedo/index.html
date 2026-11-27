@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Mercado Esporte - Página Inicial</title>
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<nav class="navbar navbar-expand-lg navbar-dark nav-custom sticky-top">
+			<div class="container">
+				<span class="navbar-brand">
+					<img
+						src="Imagens/simbolo_raio.png"
+						alt="Símbolo de raio roxo"
+						width="24"
+						height="24"
+						class="icon-img me-1"
+					/>Mercado Esporte
+				</span>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#navbarNav"
+				>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbarNav">
+					<div class="mx-auto my-2 my-lg-0 w-50">
+						<input
+							class="form-control me-2"
+							type="search"
+							placeholder="Buscar produtos"
+							aria-label="Buscar"
+						/>
+					</div>
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item">
+							<a class="nav-link" href="login.html">
+								<img
+									src="Imagens/simbolo_usuario.png"
+									alt="Símbolo de usuário"
+									width="20"
+									height="20"
+									class="icon-img me-1"
+								/>Faça seu login
+							</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="carrinho.html">
+								<img
+									src="Imagens/simbolo_carrinho.png"
+									alt="Símbolo de carrinho"
+									width="20"
+									height="20"
+									class="icon-img me-1"
+								/>Carrinho
+							</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="historico.html">
+								<img
+									src="Imagens/simbolo_historico.png"
+									alt="Símbolo de histórico"
+									width="20"
+									height="20"
+									class="icon-img me-1"
+								/>Histórico
+							</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="acompanhamento.html">
+								<img
+									src="Imagens/simbolo_caminhao.png"
+									alt="Símbolo de caminhao"
+									width="20"
+									height="20"
+									class="icon-img me-1"
+								/>Acompanhe seu pedido
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+		<div class="container mt-4">
+			<div class="hero-banner text-center">
+				<h1>Bem-vindo ao Mercado Esporte!</h1>
+				<p class="lead">
+					Os melhores produtos esportivos com as melhores ofertas para
+					você.
+				</p>
+			</div>
+
+			<h3
+				class="mb-4 text-center text-uppercase fw-bold"
+				style="color: var(--orange-main)"
+			>
+				Produtos em Destaque
+			</h3>
+
+			<div class="row row-cols-1 row-cols-md-3 g-4">
+				<div class="col">
+					<div class="card h-100 card-product text-center">
+						<img
+							src="Imagens/camisa.jpg"
+							class="card-img-top p-3"
+							alt="Camisa Esportiva"
+							style="height: 220px; object-fit: contain"
+						/>
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Camisa Esportiva Dry Fit</h5>
+							<p class="card-text text-muted">
+								Ideal para corridas e treinos intensos.
+							</p>
+							<div class="mt-auto">
+								<p class="price-tag mb-2">R$ 59,90</p>
+								<a
+									href="produto_creatina.html"
+									class="btn btn-purple w-100"
+									>Ver Detalhes</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card h-100 card-product text-center">
+						<img
+							src="Imagens/tenis1.jpg"
+							class="card-img-top p-3"
+							alt="Tênis Esportivo"
+							style="height: 220px; object-fit: contain"
+						/>
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">
+								Tênis de Corrida Performance
+							</h5>
+							<p class="card-text text-muted">
+								Amortecimento e leveza para seu treino.
+							</p>
+							<div class="mt-auto">
+								<p class="price-tag mb-2">R$ 199,90</p>
+								<a
+									href="produto_garrafa.html"
+									class="btn btn-purple w-100"
+									>Ver Detalhes</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card h-100 card-product text-center">
+						<img
+							src="Imagens/creatina.jpg"
+							class="card-img-top p-3"
+							alt="Creatina 300g"
+							style="height: 220px; object-fit: contain"
+						/>
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Pote de Creatina (300g)</h5>
+							<p class="card-text text-muted">
+								Monohidratada e 100% pura, indicado para ganho
+								de força.
+							</p>
+							<div class="mt-auto">
+								<p class="price-tag mb-2">R$ 89,90</p>
+								<a
+									href="produto_creatina.html"
+									class="btn btn-purple w-100"
+									>Ver Detalhes</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card h-100 card-product text-center">
+						<img
+							src="Imagens/garrafa.jpg"
+							class="card-img-top p-3"
+							alt="Garrafa Esportiva"
+							style="height: 220px; object-fit: contain"
+						/>
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Garrafa Esportiva 1L</h5>
+							<p class="card-text text-muted">
+								Térmica e super resistente, livre de BPA.
+							</p>
+							<div class="mt-auto">
+								<p class="price-tag mb-2">R$ 35,00</p>
+								<a
+									href="produto_garrafa.html"
+									class="btn btn-purple w-100"
+									>Ver Detalhes</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card h-100 card-product text-center">
+						<img
+							src="Imagens/barras.jpg"
+							class="card-img-top p-3"
+							alt="Barras de Proteína"
+							style="height: 220px; object-fit: contain"
+						/>
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">
+								Caixa de Barras de Proteína
+							</h5>
+							<p class="card-text text-muted">
+								12 unidades sabor chocolate com 11g de proteína
+								cada.
+							</p>
+							<div class="mt-auto">
+								<p class="price-tag mb-2">R$ 48,00</p>
+								<a
+									href="produto_creatina.html"
+									class="btn btn-purple w-100"
+									>Ver Detalhes</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card h-100 card-product text-center">
+						<img
+							src="Imagens/tenis2.jpg"
+							class="card-img-top p-3"
+							alt="Chuteira Society"
+							style="height: 220px; object-fit: contain"
+						/>
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Tênis Chuteira Society</h5>
+							<p class="card-text text-muted">
+								Alta aderência em quaisquer terrenos.
+							</p>
+							<div class="mt-auto">
+								<p class="price-tag mb-2">R$ 159,90</p>
+								<a
+									href="produto_garrafa.html"
+									class="btn btn-purple w-100"
+									>Ver Detalhes</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card h-100 card-product text-center">
+						<img
+							src="Imagens/barra.jpg"
+							class="card-img-top p-3"
+							alt="Barra de Parede"
+							style="height: 220px; object-fit: contain"
+						/>
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">
+								Barra de Parede para Calistenia
+							</h5>
+							<p class="card-text text-muted">
+								Reforçada, aguenta até 167kg de peso estático.
+							</p>
+							<div class="mt-auto">
+								<p class="price-tag mb-2">R$ 120,00</p>
+								<a
+									href="produto_creatina.html"
+									class="btn btn-purple w-100"
+									>Ver Detalhes</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card h-100 card-product text-center">
+						<img
+							src="Imagens/halteres.jpg"
+							class="card-img-top p-3"
+							alt="Halteres e Anilhas"
+							style="height: 220px; object-fit: contain"
+						/>
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Kit de Musculação</h5>
+							<p class="card-text text-muted">
+								Vem com 2 barras de halter, 8 anilhas de 5kg e 4
+								presilhas para halter.
+							</p>
+							<div class="mt-auto">
+								<p class="price-tag mb-2">R$ 180,00</p>
+								<a
+									href="produto_garrafa.html"
+									class="btn btn-purple w-100"
+									>Ver Detalhes</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card h-100 card-product text-center">
+						<img
+							src="Imagens/pretreino.jpg"
+							class="card-img-top p-3"
+							alt="Pré-Treino em Pó"
+							style="height: 220px; object-fit: contain"
+						/>
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Pré-Treino em Pó 300g</h5>
+							<p class="card-text text-muted">
+								Energia máxima e foco total no treino.
+							</p>
+							<div class="mt-auto">
+								<p class="price-tag mb-2">R$ 95,00</p>
+								<a
+									href="produto_creatina.html"
+									class="btn btn-purple w-100"
+									>Ver Detalhes</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<footer class="text-center">
+			<div class="container">
+				<p class="mb-0">&copy; 2026 Mercado Esporte</p>
+			</div>
+		</footer>
+
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>
